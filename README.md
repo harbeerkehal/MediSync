@@ -1,17 +1,47 @@
 # MediSync
 
-A software engineering project for healthcare camp workflows, including patient registration, clinical questionnaires, appointments, document management and biometric login using device authentication.
+MediSync is a full-stack mobile healthcare management application designed to streamline healthcare camp operations and improve healthcare accessibility in underserved communities, particularly in rural India.
 
-## Development setup
+The application provides healthcare workers with a centralized platform for managing patient information, clinical assessments, appointments and medical documents.
 
-- Frontend: React Native / Expo (`medisync/`)
-- Backend: Node.js / Express (`server/`)
-- Database: YugabyteDB (PostgreSQL-compatible)
+## Key Features
 
-Install dependencies with `npm ci` in each directory. Copy each `.env.example` to `.env` in the same directory. Configure the backend with a dedicated development database, its TLS CA certificate path and a newly generated JWT secret. The original database and schema setup are not included in this snapshot. Start the backend with `node server.js` from `server/` and the frontend with `npm start` from `medisync/`. For a physical phone, set `EXPO_PUBLIC_API_URL` to your development computer's reachable local address. Expo public environment variables must never contain secrets.
+- Patient registration and profile management
+- Clinical questionnaires and medical history tracking
+- Appointment scheduling and history
+- Biometric authentication
+- Medical document management
+- Healthcare analytics and reporting
+- Accessibility features, including text-to-speech
+- RESTful API integration
 
-## Privacy and limitations
+## Technology Stack
 
-This is an archived educational prototype, not a production healthcare system. Use synthetic data only. Patient uploads and local credentials are excluded from version control. Authentication, authorization, document storage, transport security and dependencies require further review before any deployment. Do not connect this prototype to real patient data.
+| Component | Technology |
+|---|---|
+| Frontend | React Native, Expo |
+| Backend | Node.js, Express.js |
+| Database | YugabyteDB, PostgreSQL |
+| Authentication | JWT, Argon2, Device Biometrics |
+| Language | JavaScript |
 
-Originally developed as a group course project; this snapshot preserves the group implementation.
+## Project Structure
+
+- `medisync/` — Mobile application frontend
+- `server/` — Backend services and REST APIs
+
+## Development Setup
+
+1. Install dependencies using `npm ci` in both directories.
+2. Copy the `.env.example` files to `.env` and configure the required environment variables.
+3. Configure a compatible development database, TLS certificate and JWT secret.
+4. Start the backend using `node server.js` from the `server/` directory.
+5. Start the frontend using `npm start` from the `medisync/` directory.
+
+The original database instance, schema setup and credentials are not included in this repository.
+
+## Project Background
+
+Originally developed in 2025 as a collaborative software engineering course project at Western University.
+
+This repository preserves the application as an academic portfolio project. The recovered version has not been retested, and sensitive data and credentials have been excluded. The application is intended for demonstration using synthetic data only and requires further security review before production use.
